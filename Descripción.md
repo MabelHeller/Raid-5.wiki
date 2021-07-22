@@ -1,4 +1,4 @@
-** >  Descripción del proyecto:**
+ >  **# Descripción del proyecto:**
 
 Este proyecto tiene como fin crear el SA File System (SAFS) que es un sistema de archivos basado en registros que se asemeja mucho a una base de datos NoSQL, el mismo se encuentra construido mediante una arquitectura distribuida llamada “Shared Disk Architecture”, este proyecto fue desarrollado usando el Lenguaje de programación Java y gestor de bases de datos: Mysql, sistema cuenta con los siguientes componentes:
 
